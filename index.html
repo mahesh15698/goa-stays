@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Goa Stays by Sanket – Book direct and save 20%</title>
+<meta name="description" content="A 3 BHK villa and a 2 BHK apartment in Goa. Message the host directly and save 20%.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🌴</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#">Goa Stays <span>by Sanket</span></a>
+    <nav><a href="#stays">Stays</a><a href="#video" id="navvideo">Video</a><a href="#enquiry">Enquire</a></nav>
+    <a class="btn wa small" data-wa="general" href="#">WhatsApp</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <p class="chip">20% off for friends &amp; family</p>
+    <h1>A home in Goa,<br>booked direct.</h1>
+    <p class="lead">A 3 BHK villa and a 2 BHK apartment, hosted by Sanket. Share your dates on WhatsApp and he will confirm availability and your discounted rate.</p>
+    <div class="row">
+      <a class="btn wa" data-wa="general" href="#">Message Sanket</a>
+      <a class="btn ghost" href="#stays">See the photos</a>
+    </div>
+  </div>
+</section>
+<div class="tiles" aria-hidden="true"></div>
+
+<section class="why">
+  <div class="wrap three">
+    <div><h3>20% off</h3><p>Friends, family and their referrals get a direct-booking discount.</p></div>
+    <div><h3>Talk to the host</h3><p>Ask about dates, guests and the area, and get a reply from Sanket himself.</p></div>
+    <div><h3>No platform fees</h3><p>Booking direct means the saving comes to you.</p></div>
+  </div>
+</section>
+
+<section id="stays">
+  <div class="wrap">
+    <h2>Choose your stay</h2>
+    <div class="props" id="props"></div>
+  </div>
+</section>
+
+<section id="video" class="sea">
+  <div class="wrap">
+    <h2>Take a look inside</h2>
+    <div class="vwrap"><iframe id="yt" title="Property walkthrough" loading="lazy" allowfullscreen></iframe></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>How booking works</h2>
+    <ol class="steps">
+      <li><b>Share your dates</b><span>Send dates and number of guests on WhatsApp or the form.</span></li>
+      <li><b>Get your rate</b><span>Sanket checks availability and confirms your 20% discount.</span></li>
+      <li><b>Confirm your stay</b><span>Agree the details with him and pack for Goa.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section id="enquiry" class="sand">
+  <div class="wrap">
+    <h2>Ask about your dates</h2>
+    <form id="enq">
+      <input type="hidden" name="access_key" id="key">
+      <input type="hidden" name="subject" value="New Goa stay enquiry">
+      <input type="text" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+      <label>Your name <input name="name" required autocomplete="name"></label>
+      <label>Phone or WhatsApp <input name="phone" type="tel" required autocomplete="tel"></label>
+      <label>Property <select name="property" id="propsel"></select></label>
+      <div class="two">
+        <label>Check-in <input name="checkin" id="ci" type="date" required></label>
+        <label>Check-out <input name="checkout" id="co" type="date" required></label>
+      </div>
+      <label>Guests <input name="guests" type="number" min="1" max="30" value="2" required></label>
+      <button class="btn" type="submit">Send enquiry</button>
+      <p id="msg" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="tiles" aria-hidden="true"></div>
+  <div class="wrap"><p>Hosted by Sanket Patil, Goa. The 20% discount applies to friends, family and their referrals.</p></div>
+</footer>
+
+<a class="btn wa float" data-wa="general" href="#">Chat on WhatsApp</a>
+
+<dialog id="lb" aria-label="Photo viewer">
+  <div class="lbin">
+    <button type="button" class="lbx" id="lbx" aria-label="Close">Close</button>
+    <img id="lbimg" alt="">
+    <div class="lbbar">
+      <button type="button" id="lbp" aria-label="Previous photo">Previous</button>
+      <span id="lbcap"></span>
+      <button type="button" id="lbn" aria-label="Next photo">Next</button>
+    </div>
+  </div>
+</dialog>
+
+<script src="js/photos.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
